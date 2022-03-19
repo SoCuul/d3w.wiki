@@ -1,6 +1,6 @@
 # Welcome to the DewSite hub.
 
-Flavour strings might seem a bit confusing at first, but they're designed to be super simple. With this wiki and new tech coming soon, it should be much easier to work with them. PLEASE read this if you are an Identifier. If you have any additional questions or concerns after reading this, please ping Tartt in Dewni.
+Flavour strings might seem a bit confusing at first, but they're designed to be super simple. With this wiki and new tech coming soon, it should be much easier to work with them. PLEASE read this if you are an Identifier. If you have any additional questions or concerns after reading this, please ping Tartt or SoCuul in Dewnicorn Drinker Discord.
 
 ## How to Read Flavour Strings
 
@@ -28,11 +28,11 @@ Also! It's usually a good idea to copy a string before submitting it just in cas
 
 ### _**What the Fuck Is This Render How Do I Identify It Is There Even a String For It**_
 
-If you are confused as to how something is identified, don't stress -- just assign it `review` and Tartt will take care of it. They made the flavor strings, so they know them best! 
+If you are confused as to how something is identified, don't stress -- just assign it `review` and someone else higher up will take care of it. Better safe than sorry.
 
 # FAQs (I think)
 
-It's fairly important that people understand why this system is designed the way it is before making suggestions as to how to make it better. Please contact Tartt in Dewni if you have any questions that aren't in this FAQ and I may add it here. 
+It's fairly important that people understand why this system is designed the way it is before making suggestions as to how to make it better. Please contact Tartt or SoCuul if you have any questions that aren't in this FAQ and it may be added here.
 
 ### How do you determine the string for a brand's flagship product?
 
@@ -50,4 +50,4 @@ Lineups with multiple long words like "Doubleshot Coffee Smoothie" get a sort of
 
 ### Sample text
 
-If you have any more questions, please DM Tartt or ping them in Dewni.
+If you have any more questions, please ping Tartt or SoCuul in Dewnicorn Drinker Discord!
