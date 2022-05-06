@@ -24,7 +24,7 @@ That should be pretty much it. It's really basic!
 
 The DewSite's search box is pretty versatile. Say you're identifying a bottle of Lipton Diet Green Tea Mixed Berry. You can simply type `dgt` (diet green tea) and it should minimize your results to, like, two. Same with flavors with original Pepsi: just type `og` and that'll minimize your results big-time. (Only some brands will do this with their flagship products... more in FAQ.)
 
-Also! It's usually a good idea to copy a string before submitting it just in case the next few are the same thing, so you can just paste it. **Try not to go too fast.** Keep on eye on the UPC -- if it changes while you're repeating a string multiple times, make sure to take a good look at the render to make sure it's the same thing. You don't want to assign the wrong string to something.
+Also! Keep on eye on the UPC -- if it changes while you're repeating a string multiple times, make sure to take a good look at the render to make sure it's the same thing. You don't want to assign the wrong string to something. But if you do by accident, just click the "Undo Submit" button and submit a new string.
 
 ### _**What the Fuck Is This Render How Do I Identify It Is There Even a String For It**_
 
