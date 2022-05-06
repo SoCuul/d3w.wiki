@@ -34,6 +34,10 @@ If you are confused as to how something is identified, don't stress -- just assi
 
 It's fairly important that people understand why this system is designed the way it is before making suggestions as to how to make it better. Please contact Tartt or SoCuul if you have any questions that aren't in this FAQ and it may be added here.
 
+## What should I do if there's no way to identify the product name?
+
+You can use the main DewSite with the UPC search function to find all renders under any upc. Browse through them to see if you can find an easily-identifiable one, otherwise identify it as `other`.
+
 ### How do you determine the string for a brand's flagship product?
 
 Most of the time, especially for unique beverages like MTN DEW and Pepsi, the flagship product is `og` while drinks like Bubly, Brisk, Lipton, etc. don't really have "flagship" products without names. A big exception is Sierra Mist, which technically does have a flagship product, but it's `sierramist.lemon_lime` solely because the flavor tagline is advertised like its variant, Cranberry Splash, is.
